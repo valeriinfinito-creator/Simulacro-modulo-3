@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>RestorApp | Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+    <div class="bg-white w-[420px] p-8 rounded-2xl shadow-lg">
+
+        <div class="flex justify-center mb-4">
+            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                🍴
+            </div>
+        </div>
+
+        <h1 class="text-2xl font-bold text-center">RestorApp</h1>
+        <p class="text-center text-gray-400 mb-6">Login to your account</p>
+
+        <label class="text-sm text-gray-600">Full Name</label>
+        <input id="name" type="text" placeholder="👤 e.g. John Doe" class="w-full mt-1 mb-4 p-3 border rounded-lg" />
+
+        <label class="text-sm text-gray-600"> Email Address</label>
+        <input id="email" type="email" placeholder="✉️ example@email.com"
+            class="w-full mt-1 mb-4 p-3 border rounded-lg" />
+
+        <label class="text-sm text-gray-600">Select Role</label>
+        <select id="role" class="w-full mt-1 mb-6 p-3 border rounded-lg">
+            <option value="user">User</option>
+            <option value="admin">Admin</option>
+        </select>
+
+        <button onclick="login()"
+            class="w-full bg-green-500 hover:bg-green-600 text-white py-3 rounded-lg font-semibold">
+            Sign In
+        </button>
+
+        <p class="text-center text-sm text-gray-500 mt-4">
+            Don't have an account?
+            <a href="register.html" class="text-green-600 font-semibold">
+                Sign up
+            </a>
+        </p>
+    </div>
+
+    <script src="js/auth.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,106 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@restorapp.com",
+      "role": "admin"
+    },
+    {
+      "id": "2439",
+      "name": "valeria",
+      "email": "valeriinfinito@gmail.com",
+      "role": "user"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Classic Beef Burger",
+      "price": 8.99,
+      "category": "burgers",
+      "description": "Premium beef patty with cheddar cheese, lettuce, and tomato.",
+      "image": "images/Classic beef burguer.jfif"
+    },
+    {
+      "id": "2",
+      "name": "Double Bacon Melt",
+      "price": 12.5,
+      "category": "burgers",
+      "description": "Two patties, crispy bacon, melted swiss cheese, and onions.",
+      "image": "images/Doble baccon melt.png"
+    },
+    {
+      "id": "3",
+      "name": "Golden Fries",
+      "price": 3.99,
+      "category": "sides",
+      "description": "Freshly cut potatoes fried to perfection with sea salt.",
+      "image": "images/Golden fries.jfif"
+    },
+    {
+      "id": "4",
+      "name": "Cola Zero",
+      "price": 2.5,
+      "category": "drinks",
+      "description": "Ice cold sugar-free cola.",
+      "image": "images/Cocacola.jfif"
+    },
+    {
+      "id": "5",
+      "name": "Donut Box",
+      "price": 6,
+      "category": "sides",
+      "description": "Assorted glazed donuts.",
+      "image": "images/Donus box.webp"
+    },
+    {
+      "id": "6",
+      "name": "pepperoni Stice",
+      "price": 4.5,
+      "category": "sides",
+      "description": "large NY style slice with double pepperoni",
+      "image": "images/Pepperoni.jfif"
+    }
+  ],
+  "orders": [
+    {
+      "id": "6545",
+      "userId": 1,
+      "items": [
+        {
+          "id": "2",
+          "name": "Double Bacon Melt",
+          "price": 12.5,
+          "category": "burgers",
+          "description": "Two patties, crispy bacon, melted swiss cheese, and onions.",
+          "image": "images/Doble baccon melt.png",
+          "quantity": 1
+        }
+      ],
+      "subtotal": 12.5,
+      "total": 13.5,
+      "status": "Delivered",
+      "date": "2026-01-29T22:03:05.202Z"
+    },
+    {
+      "id": "00ae",
+      "userId": 1,
+      "items": [
+        {
+          "id": "3",
+          "name": "Golden Fries",
+          "price": 3.99,
+          "category": "sides",
+          "description": "Freshly cut potatoes fried to perfection with sea salt.",
+          "image": "images/Golden fries.jfif",
+          "quantity": 1
+        }
+      ],
+      "subtotal": 3.99,
+      "total": 4.309200000000001,
+      "status": "Preparing",
+      "date": "2026-01-30T01:49:16.618Z"
+    }
+  ]
+}
